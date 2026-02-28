@@ -15,13 +15,13 @@
     "NOTICE",
     "LICENSE"
   ],
-  "homepage": "https://github.com/OpenLAIR/VibeLab",
+  "homepage": "https://github.com/bbsngg/demo-track-code-submission",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/OpenLAIR/VibeLab.git"
+    "url": "git+https://github.com/bbsngg/demo-track-code-submission.git"
   },
   "bugs": {
-    "url": "https://github.com/OpenLAIR/VibeLab/issues"
+    "url": "https://github.com/bbsngg/demo-track-code-submission/issues"
   },
   "scripts": {
     "dev": "concurrently --kill-others \"npm run server\" \"npm run client\"",

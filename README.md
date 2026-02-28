@@ -4,25 +4,6 @@
   <p><strong>Plan, run, and write research in one workspace.</strong></p>
 </div>
 
-<p align="center">
-<a href="https://github.com/OpenLAIR/VibeLab">
-<img src="https://img.shields.io/github/stars/OpenLAIR/VibeLab?style=for-the-badge&logo=github" alt="GitHub Stars" />
-</a>
-<a href="https://github.com/OpenLAIR/VibeLab/blob/main/LICENSE">
-<img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge" alt="License" />
-</a>
-<a href="https://join.slack.com/t/vibe-lab-group/shared_invite/zt-3r4bkcx5t-iGyRMI~r09zt7p_ND2eP9A">
-<img src="https://img.shields.io/badge/Join-Slack-4A154B?style=for-the-badge&logo=slack" alt="Join Slack" />
-</a>
-<a href="https://x.com/Vibe2038004">
-<img src="https://img.shields.io/badge/Follow-on%20X-black?style=for-the-badge&logo=x" alt="Follow on X" />
-</a>
-</p>
-
-<p align="center">
-  <a href="./README.md">English</a> | <a href="./README.zh-CN.md">中文</a>
-</p>
-
 ## Overview
 
 VibeLab is a general-purpose AI research assistant designed to help researchers and builders execute end-to-end projects across different domains. From shaping an initial idea to running experiments and preparing publication-ready outputs, VibeLab keeps the full workflow in one place so teams can focus on research quality and iteration speed.
@@ -60,7 +41,7 @@ VibeLab is a general-purpose AI research assistant designed to help researchers 
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/OpenLAIR/VibeLab.git
+git clone https://github.com/bbsngg/demo-track-code-submission.git
 cd VibeLab
 ```
 
